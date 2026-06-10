@@ -1,0 +1,93 @@
+import type { DeliveryAgent, Order } from "@/lib/types";
+
+export const mockAgents: DeliveryAgent[] = [
+  { id: "agent-1", name: "Ahmed Salem", phone: "01000000001", area: "New Cairo", active: true },
+  { id: "agent-2", name: "Mahmoud Ali", phone: "01000000002", area: "Nasr City", active: true },
+  { id: "agent-3", name: "Sara Hassan", phone: "01000000003", area: "Maadi", active: true }
+];
+
+export const mockOrders: Order[] = [
+  {
+    id: "order-1",
+    orderNumber: "ORD-1001",
+    customerName: "Mona Ibrahim",
+    customerPhone: "01111111111",
+    customerAddress: "Fifth Settlement, 90th Street",
+    storeName: "Blue Store",
+    status: "Delivered",
+    expectedDeliveryDate: "2026-06-06",
+    deliveryAgent: mockAgents[0],
+    paymentType: "cash",
+    totalAmount: 1350,
+    paidAmount: 1350,
+    remainingAmount: 0,
+    inspectionAllowed: true,
+    trackingCode: "TRK-DEMO-1001",
+    notes: "Delivered successfully.",
+    issueImages: [],
+    createdAt: "2026-06-01T09:20:00.000Z",
+    updatedAt: "2026-06-01T16:35:00.000Z"
+  },
+  {
+    id: "order-2",
+    orderNumber: "ORD-1002",
+    customerName: "Karim Nasser",
+    customerPhone: "01222222222",
+    customerAddress: "Nasr City, Abbas El Akkad",
+    storeName: "Tech Corner",
+    status: "On the way",
+    expectedDeliveryDate: "2026-06-05",
+    deliveryAgent: mockAgents[1],
+    paymentType: "deposit",
+    totalAmount: 2400,
+    paidAmount: 700,
+    remainingAmount: 1700,
+    inspectionAllowed: false,
+    trackingCode: "TRK-DEMO-1002",
+    notes: "Customer is available after 5 PM.",
+    issueImages: [],
+    createdAt: "2026-06-04T10:10:00.000Z",
+    updatedAt: "2026-06-05T08:30:00.000Z"
+  },
+  {
+    id: "order-3",
+    orderNumber: "ORD-1003",
+    customerName: "Heba Adel",
+    customerPhone: "01033333333",
+    customerAddress: "Maadi, El Nasr Street",
+    storeName: "Home Basics",
+    status: "Returned",
+    expectedDeliveryDate: "2026-06-03",
+    deliveryAgent: mockAgents[2],
+    paymentType: "prepaid",
+    totalAmount: 890,
+    paidAmount: 890,
+    remainingAmount: 0,
+    inspectionAllowed: true,
+    trackingCode: "TRK-DEMO-1003",
+    notes: "Order was returned to the warehouse.",
+    issueImages: [],
+    createdAt: "2026-06-02T11:00:00.000Z",
+    updatedAt: "2026-06-03T13:00:00.000Z"
+  },
+  {
+    id: "order-4",
+    orderNumber: "ORD-1004",
+    customerName: "Omar Khaled",
+    customerPhone: "01544444444",
+    customerAddress: "El Shorouk, District 3",
+    storeName: "Blue Store",
+    status: "Preparing",
+    expectedDeliveryDate: "2026-06-07",
+    deliveryAgent: mockAgents[0],
+    paymentType: "cash",
+    totalAmount: 560,
+    paidAmount: 0,
+    remainingAmount: 560,
+    inspectionAllowed: true,
+    trackingCode: "TRK-DEMO-1004",
+    issueImages: [],
+    createdAt: "2026-06-05T09:00:00.000Z",
+    updatedAt: "2026-06-05T09:00:00.000Z"
+  }
+];

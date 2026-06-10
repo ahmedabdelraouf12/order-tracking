@@ -1,0 +1,38 @@
+{
+  "kind": "collectionType",
+  "collectionName": "delivery_agents",
+  "info": {
+    "singularName": "delivery-agent",
+    "pluralName": "delivery-agents",
+    "displayName": "Delivery Agent",
+    "description": "Courier accounts used by the shipment tracking frontend"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "attributes": {
+    "name": {
+      "type": "string",
+      "required": true
+    },
+    "phone": {
+      "type": "string",
+      "required": true,
+      "unique": true
+    },
+    "area": {
+      "type": "string",
+      "required": true
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    },
+    "orders": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::order.order",
+      "mappedBy": "deliveryAgent"
+    }
+  }
+}
